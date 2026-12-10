@@ -7,6 +7,7 @@ on:
       - 'rr/**' # rr stads for "remote run"
   pull_request:
     branches: [ "main" ]
+  workflow_dispatch: # Allows running this workflow manually from the Actions tab or via 'gh workflow run'
 
 jobs:
   build:
