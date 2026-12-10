@@ -13,7 +13,7 @@ jobs:
   build:
     name: Build
     # https://github.com/actions/runner-images/blob/main/images/macos/macos-14-arm64-Readme.md
-    runs-on: macos-14
+    runs-on: xcode-26
 
     steps:
       - uses: actions/checkout@v3
